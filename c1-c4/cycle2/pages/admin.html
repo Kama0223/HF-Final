@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Panel - Indigenous Art Atlas</title>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header>
+    <h1>Admin Panel</h1>
+    <nav>
+      <a href="../index.html">Main Site</a>
+    </nav>
+  </header>
+
+  <hr>
+
+  <div style="display:flex; gap:2rem; align-items:flex-start;">
+    <!-- Sidebar -->
+    <aside style="min-width:220px;">
+      <h2>Sections</h2>
+      <nav>
+        <ul>
+          <li><a href="#dashboard">Dashboard</a></li>
+          <li><a href="#submissions">Submissions</a></li>
+          <li><a href="#users">Users</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#reports">Reports</a></li>
+          <li><a href="#analytics">Analytics</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main style="flex:1;">
+
+      <!-- Dashboard -->
+      <section id="dashboard">
+        <h2>Dashboard Overview</h2>
+        <p>Last updated: <time>—</time></p>
+
+        <h3>Stats</h3>
+        <ul>
+          <li>Pending Submissions: <strong>0</strong></li>
+          <li>Total Artworks: <strong>0</strong></li>
+          <li>Registered Users: <strong>0</strong></li>
+          <li>Open Reports: <strong>0</strong></li>
+        </ul>
+
+        <h3>Recent Activity</h3>
+        <ul>
+          <li>No recent activity.</li>
+        </ul>
+
+        <h3>Quick Actions</h3>
+        <p>
+          <a href="#submissions">Review Submissions</a> ·
+          <a href="#users">Manage Users</a> ·
+          <a href="#categories">Manage Categories</a>
+        </p>
+      </section>
+
+      <hr>
+
+      <!-- Submissions -->
+      <section id="submissions">
+        <h2>Art Submissions</h2>
+
+        <p><em>Filter:</em> Pending | Approved | Rejected | All (static demo)</p>
+
+        <table border="1" cellpadding="6" cellspacing="0" width="100%">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Submitted By</th>
+              <th>Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="4" align="center">No submissions found.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr>
+
+      <!-- Users -->
+      <section id="users">
+        <h2>User Management</h2>
+
+        <p><em>Search:</em> (static demo) — <em>Type Filter:</em> All | General | Artist | Admin</p>
+
+        <table border="1" cellpadding="6" cellspacing="0" width="100%">
+          <thead>
+            <tr>
+              <th>User</th>
+              <th>Email</th>
+              <th>Type</th>
+              <th>Joined</th>
+              <th>Submissions</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="6" align="center">No users to display.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr>
+
+      <!-- Categories -->
+      <section id="categories">
+        <h2>Category Management</h2>
+        <p><a href="#categories">Add Category</a> (static)</p>
+
+        <div style="display:grid; gap:1rem;">
+          <div>
+            <h3>Art Types</h3>
+            <ul>
+              <li>No types yet.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Art Periods</h3>
+            <ul>
+              <li>No periods yet.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <hr>
+
+      <!-- Reports -->
+      <section id="reports">
+        <h2>Content Reports</h2>
+        <p><em>Filter:</em> Open | Resolved | All (static demo)</p>
+
+        <table border="1" cellpadding="6" cellspacing="0" width="100%">
+          <thead>
+            <tr>
+              <th>Report ID</th>
+              <th>Item</th>
+              <th>Reason</th>
+              <th>Status</th>
+              <th>Reported On</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="5" align="center">No reports at this time.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr>
+
+      <!-- Analytics -->
+      <section id="analytics">
+        <h2>Analytics</h2>
+        <p><em>Date Range:</em> start — end (static demo)</p>
+
+        <ul>
+          <li>Submissions Over Time (placeholder)</li>
+          <li>Art Types Distribution (placeholder)</li>
+          <li>Geographic Distribution (placeholder)</li>
+          <li>User Activity (placeholder)</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>
